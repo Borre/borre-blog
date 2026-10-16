@@ -11,6 +11,10 @@ summary: "Profiles, code, and public talks."
 - [X](https://x.com/borre)
 - [RSS feed](/index.xml)
 
+**Work**
+
+- [Nireto](https://nireto.app): AI agents for short-term rental hosts and property managers (in pilot)
+
 **Speaking & media**
 
 - **May 2026** · Moderator, banking modernization panel at the launch of Huawei Cloud's Dedicated Financial Zone, Mexico City. [Huawei MX](https://www.huawei.com/mx/news/2026/huawei-cloud-nueva-zona-financiera-dedicada)
