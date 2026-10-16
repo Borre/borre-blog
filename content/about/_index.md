@@ -37,7 +37,6 @@ Full history and details: [LinkedIn](https://www.linkedin.com/in/ehernandezc/).
 
 **Certification:** HCIE-Cloud Service Solutions Architect
 
-**Education:** [removed]
 
 ## Get in touch
 
