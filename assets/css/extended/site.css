@@ -99,3 +99,4 @@ a { text-underline-offset: 4px; }
   .post-content { font-size: 19px; }
   .ed-section { margin-bottom: 60px; }
 }
+#menu .active { text-decoration: none; }
