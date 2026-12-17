@@ -1,4 +1,4 @@
 ---
 title: "Eduardo Hernández Cansino"
-description: "Technology Executive | AI & Cloud Strategy | Former CTO, Huawei Cloud Latin America | Co-founder & CTO at Nireto."
+description: "Engineering leader who still ships code | Cloud, Data & Enterprise AI | Technology Strategy & Architecture"
 ---

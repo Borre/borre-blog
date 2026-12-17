@@ -13,7 +13,7 @@ summary: "Profiles, code, and public talks."
 
 **Work**
 
-- [Nireto](https://nireto.app): AI agents for short-term rental hosts and property managers (in pilot)
+- [Nireto](https://nireto.app): AI agent project for independent vacation-rental hosts (part-time, co-founded alongside my role at Huawei)
 
 **Speaking & media**
 

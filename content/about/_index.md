@@ -1,7 +1,7 @@
 ---
 title: "About"
-description: "Eduardo Hernández Cansino: technology executive in AI and cloud strategy. Former CTO, Huawei Cloud Latin America. Co-founder & CTO at Nireto."
-summary: "Technology executive who solves business problems with technology: AI and cloud strategy, enterprise architecture, and building products people can trust."
+description: "Eduardo Hernández Cansino: engineering leader who still ships code. Cloud, data and enterprise AI. Former CTO, Huawei Cloud Latin America (2022–2026)."
+summary: "Engineering leader who solves business problems with technology: AI and cloud strategy, enterprise architecture, and building products people can trust."
 lastmod: 2026-10-16
 ---
 
@@ -9,17 +9,17 @@ I'm **Eduardo Hernández Cansino**, and I solve business problems with technolog
 
 ## Now
 
-- **AI & Cloud Strategy Lead, Public Sector Mexico, Huawei** (2026–present). I report directly to the CEO of Huawei Mexico. I coordinate technical and commercial resources to help public institutions adopt cloud and AI, with a focus on technology adoption and digital sovereignty.
-- **Co-founder & CTO, [Nireto](https://nireto.app)** (since August 2026). Nireto builds AI agents for short-term rental hosts and property managers, through its own app and WhatsApp. The product is in pilot and under active development. I lead engineering: a multi-tenant backend in Go and Postgres, the infrastructure it runs on, and the controls that keep operators in charge of any decision involving money or door access.
+- **Senior Solutions Architect, Public Sector Mexico, Huawei** (2026–present). I coordinate technical and commercial resources to help public institutions adopt cloud and AI, with a focus on technology adoption and digital sovereignty.
+- **Co-founder & CTO, [Nireto](https://nireto.app)** (part-time, since August 2026, alongside my role at Huawei). Nireto is an AI agent project for independent vacation-rental hosts. I work on a multi-tenant backend in Go and Postgres, the infrastructure it runs on, and the controls that keep operators in charge of any decision involving money or door access.
 
 ## Before
 
-- **CTO, Huawei Cloud Latin America** (Sep 2022–2026). Helped launch Huawei Cloud in Latin America. Work included core-banking decoupling, mainframe modernization, public-sector platforms, and AI education programs across the region.
+- **CTO, Huawei Cloud Latin America** (Sep 2022–2026). Helped build Huawei Cloud in Latin America. Work included core-banking decoupling, mainframe modernization, public-sector platforms, and AI education programs across the region.
 - **Senior Solutions Architect, Huawei, Latin America** (Aug 2018–Sep 2022). Cloud projects for large telecom and enterprise customers across Latin America.
 - **OpenStack & Kubernetes Sales Engineer, SUSE** (2016–2018). Solution architecture, demos and proofs of concept for enterprise and public-sector accounts in Mexico.
 - **R&D Manager and DevOps Engineer, KIO Networks** (2014–2016). Part of an early OpenStack cloud deployment in Mexico.
-- **Technical Lead, Vinco Orbis** (2012–2014). Led a delivery team on a large loyalty platform and took it from two deployments a week to daily deployments.
-- **Software Engineer, Cachinko** (2011–2012). Early-stage startup engineering.
+- **Technical Lead, Vinco Orbis** (2012–2014). Led a delivery team on a large loyalty platform.
+- **Software Engineer, Cachinko** (2012). Early-stage startup engineering.
 
 Full history and details: [LinkedIn](https://www.linkedin.com/in/ehernandezc/).
 
@@ -35,7 +35,7 @@ Full history and details: [LinkedIn](https://www.linkedin.com/in/ehernandezc/).
 - **Nov 2023** · Speaker, Huawei Cloud Summit Chile, Santiago. [Huawei Cloud](https://www.huaweicloud.com/intl/en-us/news/20231201092144825.html) · [华为云](https://www.huaweicloud.com/news/2023/20231201083201211.html) · [Data Centre Magazine, 3 Dec 2023](https://datacentremagazine.com/technology-and-ai/chiles-digital-transformation-driven-by-huawei-cloud) · [DPL News](https://dplnews.com/chile-huawei-cloud-summit-62-de-empresas-en-latam-invirtieron-hasta-25-de-su-presupuesto-en-servicios-de-nube-publica-en-2022/)
 - **2022** · Speaker, "Unleashing Data Value with Full-Lifecycle Data Intelligence", Huawei Cloud LATAM Summit. [Agenda](https://www.huaweicloud.com/intl/en-us/about/minisite/hcls.html)
 
-**Certification:** HCIE-Cloud Service Solutions Architect
+**Certification:** Huawei HCIE – Cloud Service Solutions Architect (2022)
 
 
 ## Get in touch

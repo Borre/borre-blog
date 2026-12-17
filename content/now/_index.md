@@ -9,8 +9,8 @@ lastmod: 2026-10-16
 
 **Work**
 
-- AI & Cloud Strategy Lead, Public Sector Mexico, at Huawei. I report to the CEO of Huawei Mexico and work on cloud and AI adoption and digital sovereignty for public institutions.
-- Co-founder & CTO at [Nireto](https://nireto.app): AI agents for short-term rental hosts and property managers, through our own app and WhatsApp. We're in pilot, and I lead engineering (Go + Postgres multi-tenant backend, infrastructure, and the controls that keep operators in charge of money and door access).
+- Senior Solutions Architect, Public Sector Mexico, at Huawei. I work on cloud and AI adoption and digital sovereignty for public institutions.
+- Co-founder & CTO at [Nireto](https://nireto.app), part-time alongside my role at Huawei: an AI agent project for independent vacation-rental hosts. I work on engineering (Go + Postgres multi-tenant backend, infrastructure, and the controls that keep operators in charge of money and door access).
 
 **Writing**
 
