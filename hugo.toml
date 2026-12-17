@@ -49,7 +49,7 @@ summaryLength = 30
 
   # Home hero (layouts/home.html)
   [params.hero]
-    eyebrow = "AI & Cloud Strategy"
+    eyebrow = "Cloud, Data & Enterprise AI"
     name = "Eduardo Hernández Cansino"
     headline = "Engineering leader who still ships code | Cloud, Data & Enterprise AI | Technology Strategy & Architecture"
     intro = "I solve business problems with technology. I'm Senior Solutions Architect, Public Sector Mexico, at Huawei. Before that I was CTO of Huawei Cloud Latin America (2022–2026). Alongside my role at Huawei, I co-founded [Nireto](https://nireto.app), a part-time AI agent project for independent vacation-rental hosts. I've been building software for 15+ years. Here I write about cloud, enterprise AI, and building systems people can trust with real operations."
