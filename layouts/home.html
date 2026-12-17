@@ -1,17 +1,23 @@
 {{- define "main" }}
 {{- $h := site.Params.hero }}
-<section class="ed-hero">
-  <p class="ed-eyebrow">{{ $h.eyebrow }}</p>
-  <h1 class="ed-name">{{ $h.name }}</h1>
-  <p class="ed-headline" aria-label="Headline">
-    {{- range $i, $e := split $h.headline " | " }}{{ if $i }}<span class="ed-sep" aria-hidden="true">/</span>{{ end }}<span>{{ $e }}</span>{{ end -}}
-  </p>
-  <div class="ed-intro">{{ $h.intro | markdownify }}</div>
-  <div class="ed-actions">
-    <a class="ed-link" href="{{ "posts/" | relURL }}">Read the blog <span aria-hidden="true">→</span></a>
-    <a class="ed-link" href="{{ "about/" | relURL }}">About me <span aria-hidden="true">→</span></a>
-    <span class="hero-social">{{ partial "social_icons.html" (dict "align" "left") }}</span>
+<section class="dk-hero">
+  <div class="dk-grid" aria-hidden="true"></div>
+  <div class="dk-hero-main">
+    <p class="dk-eyebrow"><span class="dk-pulse"></span>{{ $h.eyebrow }}</p>
+    <h1 class="dk-name">{{ $h.name }}</h1>
+    <div class="dk-intro">{{ $h.intro | markdownify }}</div>
+    <div class="dk-actions">
+      <a class="dk-btn dk-btn-primary" href="{{ "posts/" | relURL }}">Read the blog <span aria-hidden="true">→</span></a>
+      <a class="dk-btn dk-btn-ghost" href="{{ "about/" | relURL }}">About me</a>
+      <span class="hero-social">{{ partial "social_icons.html" (dict "align" "left") }}</span>
+    </div>
   </div>
+  <aside class="dk-panel" aria-label="Headline">
+    <div class="dk-panel-bar"><i></i><i></i><i></i></div>
+    <ol class="dk-headline">
+      {{- range $i, $e := split $h.headline " | " }}<li><span class="dk-idx">0{{ add $i 1 }}</span>{{ $e }}</li>{{ end }}
+    </ol>
+  </aside>
 </section>
 
 {{- $posts := where site.RegularPages "Type" "in" site.Params.mainSections }}
@@ -19,45 +25,48 @@
 {{- if not $featured }}{{ $featured = first 3 $posts }}{{ else }}{{ $featured = first 3 $featured }}{{ end }}
 
 {{- with $featured }}
-<section class="ed-section">
-  <h2 class="ed-label"><span>01</span> Featured</h2>
-  {{- range . }}
-  <article class="ed-feature">
-    <div class="ed-meta">{{ .Date.Format site.Params.DateFormat }} · {{ .ReadingTime }} min read</div>
-    <h3><a href="{{ .Permalink }}">{{ .Title }}</a></h3>
-    <p>{{ .Description | default (.Summary | plainify) | truncate 180 }}</p>
-    {{- with .Params.tags }}<div class="ed-tags">{{ range first 4 . }}<span>#{{ . }}</span>{{ end }}</div>{{ end }}
-  </article>
-  {{- end }}
+<section class="dk-section">
+  <div class="dk-head"><h2>Featured</h2></div>
+  <div class="dk-cards">
+    {{- range . }}
+    <a class="dk-card" href="{{ .Permalink }}">
+      <div class="dk-meta">{{ .Date.Format site.Params.DateFormat }} · {{ .ReadingTime }} min read</div>
+      <h3>{{ .Title }}</h3>
+      <p>{{ .Description | default (.Summary | plainify) | truncate 180 }}</p>
+      {{- with .Params.tags }}<div class="dk-tags">{{ range first 4 . }}<span class="dk-tag">#{{ . }}</span>{{ end }}</div>{{ end }}
+      <span class="dk-arrow" aria-hidden="true">↗</span>
+    </a>
+    {{- end }}
+  </div>
 </section>
 {{- end }}
 
-<section class="ed-section">
-  <h2 class="ed-label"><span>02</span> Latest writing <a class="ed-rss" href="{{ "index.xml" | relURL }}">RSS</a></h2>
+<section class="dk-section">
+  <div class="dk-head"><h2>Latest writing</h2><a class="dk-link" href="{{ "index.xml" | relURL }}">RSS</a></div>
   {{- if $posts }}
-  <ul class="ed-list">
+  <ul class="dk-list">
     {{- range first 8 $posts }}
     <li>
       <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2006" }}</time>
       <div>
         <a href="{{ .Permalink }}">{{ .Title }}</a>
-        {{- with .Params.tags }}<div class="ed-tags">{{ range first 4 . }}<a href="{{ (printf "tags/%s/" (urlize .)) | relURL }}">#{{ . }}</a>{{ end }}</div>{{ end }}
+        {{- with .Params.tags }}<div class="dk-tags">{{ range first 4 . }}<a class="dk-tag" href="{{ (printf "tags/%s/" (urlize .)) | relURL }}">#{{ . }}</a>{{ end }}</div>{{ end }}
       </div>
     </li>
     {{- end }}
   </ul>
-  <a class="ed-link" href="{{ "posts/" | relURL }}">All posts <span aria-hidden="true">→</span></a>
+  <a class="dk-link dk-more" href="{{ "posts/" | relURL }}">All posts →</a>
   {{- else }}
   <p class="muted">First posts coming soon.</p>
   {{- end }}
 </section>
 
 {{- with site.Taxonomies.tags }}
-<section class="ed-section">
-  <h2 class="ed-label"><span>03</span> Topics</h2>
-  <p class="ed-topics">
-    {{- range .ByCount }}<a href="{{ .Page.RelPermalink }}">{{ .Page.Title | lower }}<sup>{{ .Count }}</sup></a>{{ end -}}
-  </p>
+<section class="dk-section">
+  <div class="dk-head"><h2>Topics</h2></div>
+  <div class="dk-tags dk-cloud">
+    {{- range .ByCount }}<a class="dk-tag" href="{{ .Page.RelPermalink }}">#{{ .Page.Title | lower }} <sup>{{ .Count }}</sup></a>{{ end }}
+  </div>
 </section>
 {{- end }}
 {{- end }}
